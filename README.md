@@ -1,23 +1,26 @@
-# Hi, I'm Zihan Yang (Healer-18)
+# 大家好，我是杨子寒（Healer-18）
 
-I build small, working tools at the intersection of **AI agents and cross-border logistics** — software that has to survive real users, real deadlines, and real money, not just demos.
+**AI 学习与研究者**，专注 AI Agent、开源工具与多模型协作的实践探索——把想法做成能跑、能验证、能开源的小工具，而不是只停留在演示。
 
-## What I maintain
+## 我在研究什么
 
-- **SubnetForge** — Bittensor subnet launch kit & AI copilot: guided scaffolding, 6 incentive templates with anti-gaming guards, and static pre-chain self-checks (`forge check`, rules R0–R6). Zero wallet, zero TAO, zero cost to run.
-- **FreightChaser AI** — paste any forwarder message, get a delay-risk score (0–100) with explainable reasons and ready-to-send bilingual follow-up messages.
-- **Tongtu Voice Hotline** — AI phone agent for freight forwarding (tracking, quotes, bookings) on Twilio Conversation Relay.
-- **FitRoom** — AI virtual try-on for fashion e-commerce.
-- **Lantern Drift** — a lantern-drifting puzzle game, 30 levels, zero dependencies.
+- **AI Agent 与多智能体协作** — 多个 AI 模型分工、交叉复核、互相监督的真实工作流
+- **开源工具开发** — 桌面应用、AI Skill、自动化脚本，从最小可用版本做起
+- **大模型应用实践** — 提示词工程、模型调度、免费额度与本地部署的边界探索
 
-## How I work
+## 代表作
 
-- Ship the smallest thing that runs end to end, then harden it.
-- Every number traceable; every claim checkable in the repo.
-- Tests before features; graceful degradation over hard failures.
+- **千机阁（qianjige）** — 多 AI / 多账号隔离窗口桌面工作室，一个窗口管理全部 AI 与自媒体账号，账号隔离不串号
+- **City-Arc Vibecoding Film** — 城市弧线动态短片 AI Skill：39 刀硬切、圆弧锁构图、真动态卡点与量化验收
+- **SubnetForge** — Bittensor 子网启动套件与 AI 辅助工具：引导式脚手架、激励模板与静态自检
 
-## Currently
+## 我的工作方式
 
-- Bittensor Global Hackathon (Track 2: Developer Tools) — SubnetForge
-- Twilio Voice AI Hackathon 2027 — Tongtu Voice Hotline
-- Running Jiangxi Tongtu Supply Chain (US air / ocean / overseas warehouse)
+- 先做出最小的、端到端跑通的版本，再逐步加固
+- 每个数字可追溯，每个结论能在仓库中查证
+- 功能先验证再扩展，失败时优雅降级
+
+## 目前
+
+- 持续开源 AI 工具与 Skill，欢迎 Star 与交流
+- 学习研究多智能体协作与本地大模型部署
