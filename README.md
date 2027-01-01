@@ -11,6 +11,7 @@
 ## 代表作
 
 - **千机阁（qianjige）** — 多 AI / 多账号隔离窗口桌面工作室，一个窗口管理全部 AI 与自媒体账号，账号隔离不串号
+- **[星幕工坊（XingMu Studio）](https://github.com/Healer-18/ai-story-canvas)** — 本地优先开源 AI 短剧创作与双模节点画布工作台：一句话智能体全自动建流、生成、逐镜抽帧验收与成片导出，内置 21 项 MCP 工具、CLI 与无黑框 Win/Mac 桌面客户端
 - **City-Arc Vibecoding Film** — 城市弧线动态短片 AI Skill：39 刀硬切、圆弧锁构图、真动态卡点与量化验收
 - **SubnetForge** — Bittensor 子网启动套件与 AI 辅助工具：引导式脚手架、激励模板与静态自检
 
